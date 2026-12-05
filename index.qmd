@@ -29,10 +29,7 @@ Penulis
 ## Penulis 
 
 ![Foto Dewi Wulan](images/author/DEWI.png){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
-
-**[Dewi Wulan](https://www.linkedin.com/in/dsciencelabs/)**
-
-Mahasiswa Sains Data di **Institut Teknologi Sains Bandung (ITSB)** dengan ketertarikan pada bidang Data Analytics, Data Science, dan teknologi. Saat ini berfokus mengembangkan pengetahuan dan keterampilan
+**[Dewi Wulan](https://www.linkedin.com/in/dewi-wulan-0187a4427/)** Mahasiswa Sains Data di **Institut Teknologi Sains Bandung (ITSB)** dengan ketertarikan pada bidang Data Analytics, Data Science, dan teknologi. Saat ini berfokus mengembangkan pengetahuan dan keterampilan
  dalam pengolahan data, analisis, serta pemanfaat data untuk menghasilkan informasi yang bermakna.
 
 ## Ucapan Terima Kasih 

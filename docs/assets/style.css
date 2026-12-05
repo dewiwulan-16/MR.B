@@ -1,25 +1,43 @@
-/* 1. Latar Belakang Halaman Utama */
-body {
-  background: linear-gradient(180deg, #fdfbff 0%, #f4f0ff 50%, #fdf2f8 100%) !important;
-  color: #2b1b4e;
+/* 1. Latar Belakang Gradasi Penuh & Stabil */
+html, body {
+  background: linear-gradient(180deg, #e8d7ff 0%, #dcd0ff 50%, #ffc8e6 100%) !important;
+  background-attachment: fixed !important;
+  color: #2b1b4e !important;
   text-align: justify;
+  min-height: 100vh;
 }
 
-/* 2. Sidebar Kiri (Menu Navigasi) */
+/* 2. Transparansi Kontainer Quarto (Menghilangkan kotak putih/garis pemisah) */
+#quarto-document-content, 
+.page-columns, 
+.content, 
+main.content,
+section,
+.level2,
+.level3,
+.level4,
+div[class*="level"],
+p, li, span, h1, h2, h3, h4 {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* 3. Sidebar Kiri (Menu Navigasi) */
 #quarto-sidebar, .sidebar.sidebar-navigation {
   background: linear-gradient(160deg, #7450b4 0%, #3362a8 100%) !important;
   color: #f8fafc !important;
   border-right: 1px solid rgba(255, 219, 88, 0.2);
 }
 
-/* Judul Buku & Ikon di Sidebar Kiri */
+
 #quarto-sidebar .sidebar-title,
 #quarto-sidebar .sidebar-title a,
 #quarto-sidebar .sidebar-tools-main a {
-  color: #ffdb58 !important; /* Kuning cerah */
+  color: #ffdb58 !important;
 }
 
-/* Teks Link Menu Bab di Sidebar Kiri */
+
 #quarto-sidebar .sidebar-item-text,
 #quarto-sidebar a.sidebar-link {
   color: #e2e8f0 !important;
@@ -27,25 +45,25 @@ body {
   transition: all 0.2s ease;
 }
 
-/* PERBAIKAN: Menu Bab Aktif agar teks tidak bertabrakan */
+
 #quarto-sidebar .sidebar-item-text.active,
 #quarto-sidebar a.sidebar-link.active {
-  color: #ffdb58 !important; /* Teks kuning terang */
+  color: #ffdb58 !important;
   font-weight: bold;
   background: rgba(126, 87, 194, 0.35) !important;
-  border-left: 4px solid #ff6584 !important; /* Aksen garis pink di kiri */
+  border-left: 4px solid #ff6584 !important;
   border-radius: 6px;
   padding-left: 10px !important;
 }
 
-/* Efek Hover Menu Bab */
+
 #quarto-sidebar .sidebar-item-text:hover,
 #quarto-sidebar a.sidebar-link:hover {
   color: #ff6584 !important;
   background: rgba(255, 105, 180, 0.1) !important;
 }
 
-/* Kotak Pencarian di Sidebar */
+
 #quarto-search .aa-Input {
   background-color: rgba(255, 255, 255, 0.1) !important;
   color: #ffffff !important;
@@ -53,19 +71,19 @@ body {
   border-radius: 6px;
 }
 
-/* 3. Sidebar Kanan (Daftar Isi / TOC) agar tidak terlihat kosong */
+/* 4. Sidebar Kanan (Daftar Isi / TOC) */
 #quarto-margin-sidebar {
-  background: #fdfcff !important; /* Warna latar solid yang lembut dan bersih */
+  background: #fdfcff !important;
   border-radius: 12px;
   padding: 16px;
-  border: 1px solid rgba(126, 87, 194, 0.25); /* Garis tepi warna ungu lembut */
-  box-shadow: 0 4px 15px rgba(50, 34, 79, 0.736); /* Efek bayangan tipis agar timbul */
+  border: 1px solid rgba(126, 87, 194, 0.25);
+  box-shadow: 0 4px 15px rgba(50, 34, 79, 0.15);
 }
 
 #TOC #toc-title {
   color: #2b1b4e !important;
   font-weight: bold;
-  border-bottom: 2px solid #ff6584; /* Aksen garis pink di bawah judul Daftar Isi */
+  border-bottom: 2px solid #ff6584;
   padding-bottom: 6px;
   margin-bottom: 10px;
 }
@@ -77,43 +95,21 @@ body {
   transition: all 0.2s ease;
 }
 
-/* PERBAIKAN: Menu aktif pada Daftar Isi agar jelas dibaca */
+
 #TOC a.nav-link.active {
-  color: #2b1b4e !important; /* Teks ungu gelap agar kontras */
-  font-weight: bold;
-  background: rgba(255, 219, 88, 0.4) !important; /* Latar kuning lembut */
-  border-left: 3px solid #ff6584 !important; /* Garis indikator pink */
-}
 
-#TOC a.nav-link:hover {
-  color: #ff6584 !important;
-  background: rgba(255, 105, 180, 0.205);
-}
-
-#TOC #toc-title {
   color: #2b1b4e !important;
   font-weight: bold;
-  border-bottom: 2px solid #ff6584;
-  padding-bottom: 4px;
-}
-
-#TOC a.nav-link {
-  color: #475569 !important;
-  border-radius: 4px;
-}
-
-#TOC a.nav-link.active {
-  color: #7e57c2 !important;
-  font-weight: bold;
-  background: rgba(255, 219, 88, 0.253);
+  background: rgba(255, 219, 88, 0.35) !important;
   border-left: 3px solid #ffdb58 !important;
 }
 
 #TOC a.nav-link:hover {
   color: #ff6584 !important;
+  background: rgba(255, 105, 180, 0.1);
 }
 
-/* 4. Judul Bab & Subjudul Halaman Utama */
+/* 5. Tipografi Judul & Tautan */
 h1.title, .title {
   color: #2b1b4e !important;
 }
@@ -128,7 +124,7 @@ h2, h3 {
   padding-bottom: 6px;
 }
 
-/* 5. Link Profil (LinkedIn, GitHub, Email) */
+
 main a {
   color: #2563eb;
   text-decoration: none;
@@ -140,7 +136,7 @@ main a:hover {
   color: #ff6584;
 }
 
-/* 6. Foto Profil Avatar Kiri Atas & Tengah */
+/* 6. Avatar / Foto Profil */
 #quarto-sidebar .sidebar-header::before {
   content: "";
   display: block;
@@ -150,24 +146,50 @@ main a:hover {
   background: url("../images/author/DEWI.png") center 26% / cover no-repeat;
   border: 4px solid #fff;
   border-radius: 50%;
-  outline: 2px solid #ff6584; /* Garis luar pink */
+  outline: 2px solid #ff6584;
   outline-offset: 3px;
   box-shadow: 0 0 0 7px rgba(126, 87, 194, 0.25), 0 10px 24px rgba(40, 28, 61, 0.3);
 }
 
 #penulis .author-portrait {
-  width: 100% !important;
+  content: "";
+  display: block;
+  width: 132px;
   aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 26%;
+  margin: 1 rem auto 1.5 rem;
+  background: url("../images/author/DEWI.png") center 26% / cover no-repeat;
   border: 4px solid #fff;
   border-radius: 50%;
-  outline: 2px solid #ffdb58; /* Garis luar kuning */
+  outline: 2px solid #f958ff;
   outline-offset: 3px;
-  box-shadow: 0 0 0 7px rgba(79, 172, 254, 0.25), 0 10px 24px rgba(40, 28, 61, 0.3);
+  box-shadow: 0 0 0 7px rgba(253, 254, 255, 0.25), 0 10px 24px rgba(40, 28, 61, 0.3);
 }
 
-/* 7. Seleksi Teks (Highlight) */
+#penulis .quarto-figure-right {
+  float: right;
+  width: clamp(150px, 24vw, 220px);
+  margin: 0 0 1rem 1.5rem;
+}
+#penulis .quarto-figure-right figcaption {
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+@media (max-width: 575.98px) {
+  #penulis .quarto-figure-right {
+    float: none;
+    width: min(60%, 220px);
+    margin: 0 auto 1.5rem;
+  }
+}
+/* 7. Elemen Khusus (Blok Kode & Tabel) */
+pre, pre code, code, table {
+  background-color: rgba(255, 255, 255, 0.85) !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(126, 87, 194, 0.2) !important;
+}
+
+/* 8. Seleksi Teks (Highlight) */
 *::selection {
   background: #ffdb58;
   color: #2b1b4e;
