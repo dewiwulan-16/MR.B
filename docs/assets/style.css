@@ -1,134 +1,146 @@
-p.caption {
-  color: #777;
-  margin-top: 10px;
-}
-p code {
-  white-space: inherit;
-}
-pre {
-  word-break: normal;
-  word-wrap: normal;
-}
-pre code {
-  white-space: inherit;
-}
-
-
-/* TOC */
-
-.book .book-summary {
-    position: absolute;
-    top: 0;
-    left: -300px;
-    bottom: 0;
-    z-index: 1;
-    width: 300px;
-    color: #FFFFFF;
-    background: #315479;
-    border-right: 1px solid rgba(0,0,0,.15);
-}
-
-.book .book-summary ul.summary li a, .book .book-summary ul.summary li span {
-    margin: 5px 5px 5px 5px;
-    display: block;
-    padding: 10px 20px 10px 20px;
-    color: #FFFFFF;
-    background: 0 0;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    white-space: nowrap;
-    position: relative;
-}
-
-.book .book-summary ul.summary li.active>a {
-    padding-left: 5px;
-    border-radius: 10px 10px 10px 10px;
-    color: #FFFFFF;
-    font-weight: bold;
-    background: rgba(243,242,242,.35);
-    text-decoration: none;
-}
-
-.book .book-summary ul.summary li a:hover {
-    padding-left: 5px;
-    border-radius: 10px 10px 10px 10px;
-    font-weight: bold;
-    color: #FFFFFF;
-    background: rgba(243,242,242,.40);
-    text-decoration: none;
-}
-
-/* Tables */
-
-td, tr, th {
-    color:white !important;
-    background-color: transparent !important;
-}
-
-table {
-    border-radius: 10px 10px 10px 10px;
-    color:white !important;
-    background-color: rgb(78, 92, 104) !important;
-    padding: 6px 13px;
-    border: 1px solid #f0f0f0;
-}
-
-
-caption {
-    color:black;
-}
-
-
-/* source code copy button */
-.copy {
-  width: inherit;
-  background-color: #e2e2e2 ;
-  border: none;
-  border-radius: 2px;
-  float: right;
-  font-size: 60%;
-  padding: 4px 4px 4px 4px;
-  margin-left:5px;
-}
-
-.download {
-  width: inherit;
-  background-color: #e2e2e2 ;
-  border: none;
-  border-radius: 2px;
-  float: right;
-  font-size: 60%;
-  padding: 4px 4px 4px 4px;
-}
-
-.book .book-header.fixed {
-  font-family: 'Pacifico', sans-serif;
-  background-color:#F2F2F2;
-}
-
-.title {
-  font-family: 'Pacifico', sans-serif;  
-}
-
-.book .book-summary {
-  font-family:'PT Sans', sans-serif;
-}
-
-.book.font-family-0 {
-    font-family: 'Source Sans Pro', arial, sans-serif;
-}
-
-/*
-.book .book-body .page-wrapper .page-inner {
-  max-width: 980px !important;
-}
-*/
-
-
+/* 1. Latar Belakang Halaman Utama */
 body {
-  text-align: justify
+  background: linear-gradient(180deg, #fdfbff 0%, #f4f0ff 50%, #fdf2f8 100%) !important;
+  color: #2b1b4e;
+  text-align: justify;
 }
 
+/* 2. Sidebar Kiri (Menu Navigasi) */
+#quarto-sidebar, .sidebar.sidebar-navigation {
+  background: linear-gradient(160deg, #7450b4 0%, #3362a8 100%) !important;
+  color: #f8fafc !important;
+  border-right: 1px solid rgba(255, 219, 88, 0.2);
+}
+
+/* Judul Buku & Ikon di Sidebar Kiri */
+#quarto-sidebar .sidebar-title,
+#quarto-sidebar .sidebar-title a,
+#quarto-sidebar .sidebar-tools-main a {
+  color: #ffdb58 !important; /* Kuning cerah */
+}
+
+/* Teks Link Menu Bab di Sidebar Kiri */
+#quarto-sidebar .sidebar-item-text,
+#quarto-sidebar a.sidebar-link {
+  color: #e2e8f0 !important;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+/* PERBAIKAN: Menu Bab Aktif agar teks tidak bertabrakan */
+#quarto-sidebar .sidebar-item-text.active,
+#quarto-sidebar a.sidebar-link.active {
+  color: #ffdb58 !important; /* Teks kuning terang */
+  font-weight: bold;
+  background: rgba(126, 87, 194, 0.35) !important;
+  border-left: 4px solid #ff6584 !important; /* Aksen garis pink di kiri */
+  border-radius: 6px;
+  padding-left: 10px !important;
+}
+
+/* Efek Hover Menu Bab */
+#quarto-sidebar .sidebar-item-text:hover,
+#quarto-sidebar a.sidebar-link:hover {
+  color: #ff6584 !important;
+  background: rgba(255, 105, 180, 0.1) !important;
+}
+
+/* Kotak Pencarian di Sidebar */
+#quarto-search .aa-Input {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 219, 88, 0.3) !important;
+  border-radius: 6px;
+}
+
+/* 3. Sidebar Kanan (Daftar Isi / TOC) agar tidak terlihat kosong */
+#quarto-margin-sidebar {
+  background: #fdfcff !important; /* Warna latar solid yang lembut dan bersih */
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid rgba(126, 87, 194, 0.25); /* Garis tepi warna ungu lembut */
+  box-shadow: 0 4px 15px rgba(50, 34, 79, 0.736); /* Efek bayangan tipis agar timbul */
+}
+
+#TOC #toc-title {
+  color: #2b1b4e !important;
+  font-weight: bold;
+  border-bottom: 2px solid #ff6584; /* Aksen garis pink di bawah judul Daftar Isi */
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+#TOC a.nav-link {
+  color: #475569 !important;
+  border-radius: 4px;
+  padding: 4px 8px;
+  transition: all 0.2s ease;
+}
+
+/* PERBAIKAN: Menu aktif pada Daftar Isi agar jelas dibaca */
+#TOC a.nav-link.active {
+  color: #2b1b4e !important; /* Teks ungu gelap agar kontras */
+  font-weight: bold;
+  background: rgba(255, 219, 88, 0.4) !important; /* Latar kuning lembut */
+  border-left: 3px solid #ff6584 !important; /* Garis indikator pink */
+}
+
+#TOC a.nav-link:hover {
+  color: #ff6584 !important;
+  background: rgba(255, 105, 180, 0.205);
+}
+
+#TOC #toc-title {
+  color: #2b1b4e !important;
+  font-weight: bold;
+  border-bottom: 2px solid #ff6584;
+  padding-bottom: 4px;
+}
+
+#TOC a.nav-link {
+  color: #475569 !important;
+  border-radius: 4px;
+}
+
+#TOC a.nav-link.active {
+  color: #7e57c2 !important;
+  font-weight: bold;
+  background: rgba(255, 219, 88, 0.253);
+  border-left: 3px solid #ffdb58 !important;
+}
+
+#TOC a.nav-link:hover {
+  color: #ff6584 !important;
+}
+
+/* 4. Judul Bab & Subjudul Halaman Utama */
+h1.title, .title {
+  color: #2b1b4e !important;
+}
+
+.subtitle {
+  color: #7e57c2 !important;
+}
+
+h2, h3 {
+  color: #1e3a63 !important;
+  border-bottom: 2px solid rgba(255, 101, 132, 0.2);
+  padding-bottom: 6px;
+}
+
+/* 5. Link Profil (LinkedIn, GitHub, Email) */
+main a {
+  color: #2563eb;
+  text-decoration: none;
+  border-bottom: 1px dashed #ff6584;
+  transition: color 0.2s;
+}
+
+main a:hover {
+  color: #ff6584;
+}
+
+/* 6. Foto Profil Avatar Kiri Atas & Tengah */
 #quarto-sidebar .sidebar-header::before {
   content: "";
   display: block;
@@ -138,19 +150,9 @@ body {
   background: url("../images/author/DEWI.png") center 26% / cover no-repeat;
   border: 4px solid #fff;
   border-radius: 50%;
-  outline: 2px solid #315479;
+  outline: 2px solid #ff6584; /* Garis luar pink */
   outline-offset: 3px;
-  box-shadow: 0 0 0 7px rgba(49, 84, 121, 0.12), 0 10px 24px rgba(0, 40, 70, 0.2);
-}
-
-#penulis .quarto-figure-right {
-  float: right;
-  width: clamp(150px, 24vw, 220px);
-  margin: 0 0 1rem 1.5rem;
-}
-
-#penulis .quarto-figure-right figure {
-  margin: 0;
+  box-shadow: 0 0 0 7px rgba(126, 87, 194, 0.25), 0 10px 24px rgba(40, 28, 61, 0.3);
 }
 
 #penulis .author-portrait {
@@ -160,42 +162,17 @@ body {
   object-position: center 26%;
   border: 4px solid #fff;
   border-radius: 50%;
-  outline: 2px solid #315479;
+  outline: 2px solid #ffdb58; /* Garis luar kuning */
   outline-offset: 3px;
-  box-shadow: 0 0 0 7px rgba(49, 84, 121, 0.12), 0 10px 24px rgba(0, 40, 70, 0.2);
+  box-shadow: 0 0 0 7px rgba(79, 172, 254, 0.25), 0 10px 24px rgba(40, 28, 61, 0.3);
 }
 
-#penulis .quarto-figure-right figcaption {
-  margin-top: 0.75rem;
-  text-align: center;
-}
-
-@media (max-width: 575.98px) {
-  #penulis .quarto-figure-right {
-    float: none;
-    width: min(60%, 220px);
-    margin: 0 auto 1.5rem;
-  }
-}
-
-
-.nocopy {
-        -webkit-touch-callout: none;  /* iOS Safari */   
-	-webkit-user-select: none;    /* Chrome all / Safari all */
-	-khtml-user-select: none;     /* Konqueror */
-	-moz-user-select: none;       /* Firefox all */
-	-ms-user-select: none;        /* IE 10+ */
-	-o-user-select: none;
-	user-select: none;            /* Likely future */
-}
-
-/* NO SELECT + HIGHLIGHT COLOR */
-* {
-  user-select: none;
-}
+/* 7. Seleksi Teks (Highlight) */
 *::selection {
-  background: none;
+  background: #ffdb58;
+  color: #2b1b4e;
 }
 *::-moz-selection {
-  background: none;
+  background: #ffdb58;
+  color: #2b1b4e;
 }
